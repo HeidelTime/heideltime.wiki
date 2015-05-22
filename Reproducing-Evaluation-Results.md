@@ -40,7 +40,6 @@ To have the evaluation run in an organized fashion, we'll first create a directo
   1. Download our preparation and evaluation scripts archive scripts.tar.gz/.zip (see our [download page](http://dbs.ifi.uni-heidelberg.de/index.php?id=form-downloads)) and extract them to EVALPATH, so that these scripts will reside in `EVALPATH/scripts/`.
 
 
----
 
 # Preparation of corpora
 
@@ -48,12 +47,12 @@ Prepare the corpora so that they can be read by the UIMA collection readers and 
 
 Go to `EVALPATH/scripts/` and run the `prepare_corpus.sh` script for the corpus that shall be used for evaluation.
 
-> Usage:
+Usage:
 ```
   bash prepare_corpus.sh <CORPUS_NAME> <EVALPATH>
 ```
 
-> Valid choices for CORPUS\_NAME:
+Valid choices for CORPUS\_NAME:
   * Tern 2004 training data: `tern2004training`
   * Tern 2005 training data: `ace2005training`
   * TimeBank-1.2 corpus: `timebank12`
@@ -70,15 +69,13 @@ Go to `EVALPATH/scripts/` and run the `prepare_corpus.sh` script for the corpus 
   * Arabic corpora: `ace2005trainingArabic`, `arabic_test-50-star`
 
 
----
-
 # Create UIMA workflows
 
 Create UIMA workflows and save them in the `EVALPATH/uima_workflows/` folder.
 
 To create a UIMA workflow, use UIMA's collection processing engine (`runCPE.sh`). Then load the descriptor files of the corresponding components and set the paramters as described below. The components are all part of the UIMA **HeidelTime** kit. In order for the TreeTaggerWrapper Annotator to run, you will need to set up TreeTagger on your system. This is detailed in the project's [readme.txt](https://code.google.com/p/heideltime/source/browse/doc/readme.txt) file.
   * **Tern 2004 training data**
-> > save workflow as: `EVALPATH/uima_workflows/tern2004training_workflow.xml`
+  save workflow as: `EVALPATH/uima_workflows/tern2004training_workflow.xml`
     * Collection Reader: ACE Tern Reader
       * Input Directory: `EVALPATH/corpora/tern-1.0/data/english/docs_separated/in/`
       * Annotate Creation Time: `true`
@@ -101,7 +98,7 @@ To create a UIMA workflow, use UIMA's collection processing engine (`runCPE.sh`)
       * Output Directory: `EVALPATH/uima_output/tern2004training/keyinline`
 
   * **ACE 2005 training data**
-> > save workflow as: `EVALPATH/uima_workflows/ace2005training_workflow.xml`
+  save workflow as: `EVALPATH/uima_workflows/ace2005training_workflow.xml`
     * Collection Reader: ACE Tern Reader
       * Input Directory: `EVALPATH/corpora/ace_2005_td_v7/data/English/docs_separated/in/`
       * Annotate Creation Time: `true`
@@ -124,7 +121,7 @@ To create a UIMA workflow, use UIMA's collection processing engine (`runCPE.sh`)
       * Output Directory: `EVALPATH/uima_output/ace2005training/keyinline`
 
   * **AncientTimes Arabic**
-> > save workflow as: `EVALPATH/uima_workflows/ancienttimes-ar_workflow.xml`
+  save workflow as: `EVALPATH/uima_workflows/ancienttimes-ar_workflow.xml`
     * Collection Reader: TempEval-3 Reader
       * Input Directory: `EVALPATH/corpora/AncientTimesCorpus/arabic/untagged`
       * Annotate Creation Time: `true`
@@ -147,7 +144,7 @@ To create a UIMA workflow, use UIMA's collection processing engine (`runCPE.sh`)
       * Convert Timex 3 To 2: `false`
 
   * **AncientTimes German**
-> > save workflow as: `EVALPATH/uima_workflows/ancienttimes-de_workflow.xml`
+  save workflow as: `EVALPATH/uima_workflows/ancienttimes-de_workflow.xml`
     * Collection Reader: TempEval-3 Reader
       * Input Directory: `EVALPATH/corpora/AncientTimesCorpus/german/untagged`
       * Annotate Creation Time: `true`
@@ -170,7 +167,7 @@ To create a UIMA workflow, use UIMA's collection processing engine (`runCPE.sh`)
       * Output Directory: `EVALPATH/uima_output/ancienttimes-de`
 
   * **AncientTimes English**
-> > save workflow as: `EVALPATH/uima_workflows/ancienttimes-en_workflow.xml`
+  save workflow as: `EVALPATH/uima_workflows/ancienttimes-en_workflow.xml`
     * Collection Reader: TempEval-3 Reader
       * Input Directory: `EVALPATH/corpora/AncientTimesCorpus/english/untagged`
       * Annotate Creation Time: `true`
@@ -193,7 +190,7 @@ To create a UIMA workflow, use UIMA's collection processing engine (`runCPE.sh`)
       * Output Directory: `EVALPATH/uima_output/ancienttimes-en`
 
   * **AncientTimes Spanish**
-> > save workflow as: `EVALPATH/uima_workflows/ancienttimes-es_workflow.xml`
+  save workflow as: `EVALPATH/uima_workflows/ancienttimes-es_workflow.xml`
     * Collection Reader: TempEval-3 Reader
       * Input Directory: `EVALPATH/corpora/AncientTimesCorpus/spanish/untagged`
       * Annotate Creation Time: `true`
@@ -216,7 +213,7 @@ To create a UIMA workflow, use UIMA's collection processing engine (`runCPE.sh`)
       * Output Directory: `EVALPATH/uima_output/ancienttimes-es`
 
   * **AncientTimes French**
-> > save workflow as: `EVALPATH/uima_workflows/ancienttimes-fr_workflow.xml`
+  save workflow as: `EVALPATH/uima_workflows/ancienttimes-fr_workflow.xml`
     * Collection Reader: TempEval-3 Reader
       * Input Directory: `EVALPATH/corpora/AncientTimesCorpus/french/untagged`
       * Annotate Creation Time: `true`
@@ -239,7 +236,7 @@ To create a UIMA workflow, use UIMA's collection processing engine (`runCPE.sh`)
       * Output Directory: `EVALPATH/uima_output/ancienttimes-fr`
 
   * **AncientTimes Italian**
-> > save workflow as: `EVALPATH/uima_workflows/ancienttimes-it_workflow.xml`
+  save workflow as: `EVALPATH/uima_workflows/ancienttimes-it_workflow.xml`
     * Collection Reader: TempEval-3 Reader
       * Input Directory: `EVALPATH/corpora/AncientTimesCorpus/italian/untagged`
       * Annotate Creation Time: `true`
@@ -262,7 +259,7 @@ To create a UIMA workflow, use UIMA's collection processing engine (`runCPE.sh`)
       * Output Directory: `EVALPATH/uima_output/ancienttimes-it`
 
   * **AncientTimes Dutch**
-> > save workflow as: `EVALPATH/uima_workflows/ancienttimes-nl_workflow.xml`
+  save workflow as: `EVALPATH/uima_workflows/ancienttimes-nl_workflow.xml`
     * Collection Reader: TempEval-3 Reader
       * Input Directory: `EVALPATH/corpora/AncientTimesCorpus/dutch/untagged`
       * Annotate Creation Time: `true`
@@ -285,7 +282,7 @@ To create a UIMA workflow, use UIMA's collection processing engine (`runCPE.sh`)
       * Output Directory: `EVALPATH/uima_output/ancienttimes-nl`
 
   * **AncientTimes Vietnamese**
-> > save workflow as: `EVALPATH/uima_workflows/ancienttimes-vn_workflow.xml`
+  save workflow as: `EVALPATH/uima_workflows/ancienttimes-vn_workflow.xml`
     * Collection Reader: TempEval-3 Reader
       * Input Directory: `EVALPATH/corpora/AncientTimesCorpus/vietnamese/untagged`
     * Analysis Engine: JVnTextProWrapper
@@ -307,7 +304,7 @@ To create a UIMA workflow, use UIMA's collection processing engine (`runCPE.sh`)
       * Output Directory: `EVALPATH/uima_output/ancienttimes-vn`
 
   * **Arabic Training 203**
-> > save workflow as: `EVALPATH/uima_workflows/arabic_training-203_workflow.xml`
+  save workflow as: `EVALPATH/uima_workflows/arabic_training-203_workflow.xml`
     * Collection Reader: ACE Tern Reader
       * Input Directory: `EVALPATH/corpora/ace_2005_td_v7/data/Arabic/docs_separated/training-203/in`
       * Annotate Creation Time: `true`
@@ -330,7 +327,7 @@ To create a UIMA workflow, use UIMA's collection processing engine (`runCPE.sh`)
       * Convert Timex 3 To 2: `false`
 
   * **Arabic Test 150**
-> > save workflow as: `EVALPATH/uima_workflows/arabic_test-150_workflow.xml`
+  save workflow as: `EVALPATH/uima_workflows/arabic_test-150_workflow.xml`
     * Collection Reader: ACE Tern Reader
       * Input Directory: `EVALPATH/corpora/ace_2005_td_v7/data/Arabic/docs_separated/test-150/in`
       * Annotate Creation Time: `true`
@@ -353,7 +350,7 @@ To create a UIMA workflow, use UIMA's collection processing engine (`runCPE.sh`)
       * Convert Timex 3 To 2: `false`
 
   * **Arabic Test 50**
-> > save workflow as: `EVALPATH/uima_workflows/arabic_test-50_workflow.xml`
+  save workflow as: `EVALPATH/uima_workflows/arabic_test-50_workflow.xml`
     * Collection Reader: ACE Tern Reader
       * Input Directory: `EVALPATH/corpora/ace_2005_td_v7/data/Arabic/docs_separated/test-50/in`
       * Annotate Creation Time: `true`
@@ -376,7 +373,7 @@ To create a UIMA workflow, use UIMA's collection processing engine (`runCPE.sh`)
       * Convert Timex 3 To 2: `false`
 
   * **Arabic Test 50 Star**
-> > save workflow as: `EVALPATH/uima_workflows/arabic_test-50-star_workflow.xml`
+  save workflow as: `EVALPATH/uima_workflows/arabic_test-50-star_workflow.xml`
     * Collection Reader: ACE Tern Reader
       * Input Directory: `EVALPATH/corpora/ace_2005_td_v7/data/Arabic/test-50-star/docs_separated/in`
       * Annotate Creation Time: `true`
@@ -399,7 +396,7 @@ To create a UIMA workflow, use UIMA's collection processing engine (`runCPE.sh`)
       * Convert Timex 3 To 2: `false`
 
   * **Arabic Test 50 Star for TE3-tools evaluation**
-> > save workflow as: `EVALPATH/uima_workflows/arabic_test-50-star-te3_workflow.xml`
+  save workflow as: `EVALPATH/uima_workflows/arabic_test-50-star-te3_workflow.xml`
     * Collection Reader: TempEval-3 Reader
       * Input Directory: `EVALPATH/corpora/arabic_test-50-star-te3/`
       * Annotate Creation Time: `true`
@@ -422,7 +419,7 @@ To create a UIMA workflow, use UIMA's collection processing engine (`runCPE.sh`)
       * Convert Timex 3 To 2: `false`
 
   * **TimeBank-1.2**
-> > save workflow as: `EVALPATH/uima_workflows/timebank12_workflow.xml`
+  save workflow as: `EVALPATH/uima_workflows/timebank12_workflow.xml`
     * Collection Reader: ACE Tern Reader
       * Input Directory: `EVALPATH/corpora/timebank_1_2/data/timex2version/in`
       * Annotate Creation Time: `true`
@@ -445,7 +442,7 @@ To create a UIMA workflow, use UIMA's collection processing engine (`runCPE.sh`)
       * Output Directory: `EVALPATH/uima_output/timebank12/keyinline`
 
   * **TempEval-2**
-> > save workflow as: `EVALPATH/uima_workflows/tempeval2eval_workflow.xml`
+  save workflow as: `EVALPATH/uima_workflows/tempeval2eval_workflow.xml`
     * Collection Reader: TempEval-2 Reader
       * Input Directory: `EVALPATH/corpora/tempeval2-data/test/english/entities`
       * Charset: empty
@@ -469,7 +466,7 @@ To create a UIMA workflow, use UIMA's collection processing engine (`runCPE.sh`)
       * Output Directory: `EVALPATH/uima_output/tempeval2eval/temp2files`
 
   * **TempEval-2 Spanish**
-> > save workflow as: `EVALPATH/uima_workflows/tempeval2eval-es_workflow.xml`
+  save workflow as: `EVALPATH/uima_workflows/tempeval2eval-es_workflow.xml`
     * Collection Reader: TempEval-2 Reader
       * Input Directory: `EVALPATH/corpora/tempeval2-data/test/spanish/entities`
       * Charset: empty
@@ -493,7 +490,7 @@ To create a UIMA workflow, use UIMA's collection processing engine (`runCPE.sh`)
       * Output Directory: `EVALPATH/uima_output/tempeval2eval-es/temp2files`
 
   * **TempEval-2 Italian**
-> > save workflow as: `EVALPATH/uima_workflows/tempeval2eval-it_workflow.xml`
+  save workflow as: `EVALPATH/uima_workflows/tempeval2eval-it_workflow.xml`
     * Collection Reader: TempEval-2 Reader
       * Input Directory: `EVALPATH/corpora/tempeval2-data/test/italian/entities`
       * Charset: empty
@@ -517,7 +514,7 @@ To create a UIMA workflow, use UIMA's collection processing engine (`runCPE.sh`)
       * Output Directory: `EVALPATH/uima_output/tempeval2eval-it/temp2files`
 
   * **TempEval-2 Italian Training for TE3-tools evaluation**
-> > save workflow as: `EVALPATH/uima_workflows/te2italian-train_workflow.xml`
+  save workflow as: `EVALPATH/uima_workflows/te2italian-train_workflow.xml`
     * Collection Reader: TempEval-3 Reader
       * Input Directory: `EVALPATH/corpora/tempeval2-data/training/italian/te3style/input`
     * Analysis Engine: TreeTaggerWrapper
@@ -539,7 +536,7 @@ To create a UIMA workflow, use UIMA's collection processing engine (`runCPE.sh`)
       * Output Directory: `EVALPATH/uima_output/te2italian-train`
 
   * **TempEval-2 Italian Test for TE3-tools evaluation**
-> > save workflow as: `EVALPATH/uima_workflows/te2italian-eval_workflow.xml`
+  save workflow as: `EVALPATH/uima_workflows/te2italian-eval_workflow.xml`
     * Collection Reader: TempEval-3 Reader
       * Input Directory: `EVALPATH/corpora/tempeval2-data/test/italian/te3style/input`
     * Analysis Engine: TreeTaggerWrapper
@@ -561,7 +558,7 @@ To create a UIMA workflow, use UIMA's collection processing engine (`runCPE.sh`)
       * Output Directory: `EVALPATH/uima_output/te2italian-eval`
 
   * **TempEval-2 Chinese Training**
-> > save workflow as: `EVALPATH/uima_workflows/tempeval2train-cn_workflow.xml`
+  save workflow as: `EVALPATH/uima_workflows/tempeval2train-cn_workflow.xml`
     * Collection Reader: TempEval-2 Reader
       * Input Directory: `EVALPATH/corpora/tempeval2-data/training/chinese/data/`
       * Charset: `GBK`
@@ -585,7 +582,7 @@ To create a UIMA workflow, use UIMA's collection processing engine (`runCPE.sh`)
       * Output Directory: `EVALPATH/uima_output/tempeval2train-cn/temp2files`
 
   * **TempEval-2 Chinese Test**
-> > save workflow as: `EVALPATH/uima_workflows/tempeval2eval-cn_workflow.xml`
+  save workflow as: `EVALPATH/uima_workflows/tempeval2eval-cn_workflow.xml`
     * Collection Reader: TempEval-2 Reader
       * Input Directory: `EVALPATH/corpora/tempeval2-data/test/chinese/entities/`
       * Charset: `GBK`
@@ -609,7 +606,7 @@ To create a UIMA workflow, use UIMA's collection processing engine (`runCPE.sh`)
       * Output Directory: `EVALPATH/uima_output/tempeval2eval-cn/temp2files`
 
   * **TempEval-2 Chinese Training CLEAN**
-> > save workflow as: `EVALPATH/uima_workflows/tempeval2train-cn-clean_workflow.xml`
+  save workflow as: `EVALPATH/uima_workflows/tempeval2train-cn-clean_workflow.xml`
     * Collection Reader: TempEval-2 Reader
       * Input Directory: `EVALPATH/corpora/tempeval2-data/training/chinese/data-clean/`
       * Charset: `GBK`
@@ -633,7 +630,7 @@ To create a UIMA workflow, use UIMA's collection processing engine (`runCPE.sh`)
       * Output Directory: `EVALPATH/uima_output/tempeval2train-cn-clean/temp2files`
 
   * **TempEval-2 Chinese Test CLEAN**
-> > save workflow as: `EVALPATH/uima_workflows/tempeval2eval-cn-clean_workflow.xml`
+  save workflow as: `EVALPATH/uima_workflows/tempeval2eval-cn-clean_workflow.xml`
     * Collection Reader: TempEval-2 Reader
       * Input Directory: `EVALPATH/corpora/tempeval2-data/test/chinese/entities-clean/`
       * Charset: `GBK`
@@ -657,7 +654,7 @@ To create a UIMA workflow, use UIMA's collection processing engine (`runCPE.sh`)
       * Output Directory: `EVALPATH/uima_output/tempeval2eval-cn-clean/temp2files`
 
   * **TempEval-2 Chinese Training IMPROVED**
-> > save workflow as: `EVALPATH/uima_workflows/tempeval2train-cn-improved_workflow.xml`
+  save workflow as: `EVALPATH/uima_workflows/tempeval2train-cn-improved_workflow.xml`
     * Collection Reader: TempEval-2 Reader
       * Input Directory: `EVALPATH/corpora/tempeval2-data/training/chinese/data-improved/`
       * Charset: `GBK`
@@ -681,7 +678,7 @@ To create a UIMA workflow, use UIMA's collection processing engine (`runCPE.sh`)
       * Output Directory: `EVALPATH/uima_output/tempeval2train-cn-improved/temp2files`
 
   * **TempEval-2 Chinese Test IMPROVED**
-> > save workflow as: `EVALPATH/uima_workflows/tempeval2eval-cn-improved_workflow.xml`
+  save workflow as: `EVALPATH/uima_workflows/tempeval2eval-cn-improved_workflow.xml`
     * Collection Reader: TempEval-2 Reader
       * Input Directory: `EVALPATH/corpora/tempeval2-data/test/chinese/entities-improved/`
       * Charset: `GBK`
@@ -705,7 +702,7 @@ To create a UIMA workflow, use UIMA's collection processing engine (`runCPE.sh`)
       * Output Directory: `EVALPATH/uima_output/tempeval2eval-cn-improved/temp2files`
 
   * **WikiWars**
-> > save workflow as: `EVALPATH/uima_workflows/wikiwars_workflow.xml`
+  save workflow as: `EVALPATH/uima_workflows/wikiwars_workflow.xml`
     * Collection Reader: ACE Tern Reader
       * Input Directory: `EVALPATH/corpora/WikiWars_20101004/in`
       * Annotate Creation Time: `true`
@@ -728,7 +725,7 @@ To create a UIMA workflow, use UIMA's collection processing engine (`runCPE.sh`)
       * Output Directory: `EVALPATH/uima_output/wikiwars/keyinline`
 
   * **WikiWarsDE**
-> > save workflow as: `EVALPATH/uima_workflows/wikiwarsde_workflow.xml`
+  save workflow as: `EVALPATH/uima_workflows/wikiwarsde_workflow.xml`
     * Collection Reader: ACE Tern Reader
       * Input Directory: `EVALPATH/corpora/WikiWarsDE_20110412/in`
       * Annotate Creation Time: `true`
@@ -751,7 +748,7 @@ To create a UIMA workflow, use UIMA's collection processing engine (`runCPE.sh`)
       * Output Directory: `EVALPATH/uima_output/wikiwarsde/keyinline`
 
   * **WikiWarsVN** (TempEval-3 style)
-> > save workflow as: `EVALPATH/uima_workflows/wikiwarsvn-te3_workflow.xml`
+  save workflow as: `EVALPATH/uima_workflows/wikiwarsvn-te3_workflow.xml`
     * Collection Reader: TempEval-3 Reader
       * Input Directory: `EVALPATH/corpora/WikiWarsVN-TE3/untagged`
     * Analysis Engine: JVnTextProWrapper
@@ -773,7 +770,7 @@ To create a UIMA workflow, use UIMA's collection processing engine (`runCPE.sh`)
       * Output Directory: `EVALPATH/uima_output/wikiwarsvn-te3`
 
   * **WikiWarsHR**
-> > save workflow as: `EVALPATH/uima_workflows/wikiwarshr_workflow.xml`
+  save workflow as: `EVALPATH/uima_workflows/wikiwarshr_workflow.xml`
     * Collection Reader: TempEval-3 Reader
       * Input Directory: `EVALPATH/corpora/TakeLab-WikiWarsHr/timeml`
     * Analysis Engine: HunPosTaggerWrapper
@@ -794,7 +791,7 @@ To create a UIMA workflow, use UIMA's collection processing engine (`runCPE.sh`)
       * Output Directory: `EVALPATH/uima_output/wikiwarshr`
 
   * **Time4SMS**
-> > save workflow as: `EVALPATH/uima_workflows/time4sms_workflow.xml`
+  save workflow as: `EVALPATH/uima_workflows/time4sms_workflow.xml`
     * Collection Reader: ACE Tern Reader
       * Input Directory: `EVALPATH/corpora/Time4SMS/in`
       * Annotate Creation Time: `true`
@@ -817,7 +814,7 @@ To create a UIMA workflow, use UIMA's collection processing engine (`runCPE.sh`)
       * Output Directory: `EVALPATH/uima_output/time4sms/keyinline`
 
   * **Time4SCI**
-> > save workflow as: `EVALPATH/uima_workflows/time4sci_workflow.xml`
+  save workflow as: `EVALPATH/uima_workflows/time4sci_workflow.xml`
     * Collection Reader: ACE Tern Reader
       * Input Directory: `EVALPATH/corpora/Time4SCI/in`
       * Annotate Creation Time: `true`
@@ -840,7 +837,7 @@ To create a UIMA workflow, use UIMA's collection processing engine (`runCPE.sh`)
       * Output Directory: `EVALPATH/uima_output/time4sci/keyinline`
 
   * **I-CAB TIMEX 07**
-> > save workflow as: `EVALPATH/uima_workflows/icab-test_workflow.xml`
+  save workflow as: `EVALPATH/uima_workflows/icab-test_workflow.xml`
     * Collection Reader: ACE Tern Reader
       * Input Directory: `EVALPATH/corpora/I-CAB_All/TIMEX-07/I-CAB-evalita07-TIMEX-test/docs_separated/in/`
       * Annotate Creation Time: `true`
@@ -863,7 +860,7 @@ To create a UIMA workflow, use UIMA's collection processing engine (`runCPE.sh`)
       * Output Directory: `EVALPATH/uima_output/icab-test/keyinline`
 
   * **TempEval-3 Platinum**
-> > save workflow as: `EVALPATH/uima_workflows/te3platinum_workflow.xml`
+  save workflow as: `EVALPATH/uima_workflows/te3platinum_workflow.xml`
     * Collection Reader: TempEval-3 Reader
       * Input Directory: `EVALPATH/corpora/TempEval-3/te3-platinum/`
     * Analysis Engine: TreeTaggerWrapper
@@ -885,7 +882,7 @@ To create a UIMA workflow, use UIMA's collection processing engine (`runCPE.sh`)
       * Output Directory: `EVALPATH/uima_output/te3platinum`
 
   * **TempEval-3 Spanish**
-> > save workflow as: `EVALPATH/uima_workflows/te3spanish_workflow.xml`
+  save workflow as: `EVALPATH/uima_workflows/te3spanish_workflow.xml`
     * Collection Reader: TempEval-3 Reader
       * Input Directory: `EVALPATH/corpora/TempEval-3/testES-TaskABC`
     * Analysis Engine: TreeTaggerWrapper
@@ -907,7 +904,7 @@ To create a UIMA workflow, use UIMA's collection processing engine (`runCPE.sh`)
       * Output Directory: `EVALPATH/uima_output/te3spanish`
 
   * **French TimeBank 1.1**
-> > save workflow as: `EVALPATH/uima_workflows/timebank-fr_workflow.xml`
+  save workflow as: `EVALPATH/uima_workflows/timebank-fr_workflow.xml`
     * Collection Reader: TempEval-3 Reader
       * Input Directory: `EVALPATH/corpora/FR-TimeBank1.1/Data`
     * Analysis Engine: TreeTaggerWrapper
@@ -929,7 +926,7 @@ To create a UIMA workflow, use UIMA's collection processing engine (`runCPE.sh`)
       * Output Directory: `EVALPATH/uima_output/timebank-fr`
 
   * **EVALITA 2014 Test**
-> > save workflow as: `EVALPATH/uima_workflows/evalita-taskA_workflow.xml`
+  save workflow as: `EVALPATH/uima_workflows/evalita-taskA_workflow.xml`
     * Collection Reader: Eventi 2014 Reader
       * Input Directory: `EVALPATH/corpora/Gold_Standard-EVENTI-2014/Gold_Full_Main/Annotated_Data_Main`
     * Analysis Engine: TreeTaggerWrapper
