@@ -199,21 +199,27 @@ The Spanish TempEval2 Evaluation Corpus is essentially the same as TempEval 3 ve
   * **Attribute type F1**: 85.61%
 
 ### TempEval 2 Chinese Original + CLEAN + IMPROVED Training Corpora
+
 Original:
+
 | Precision | Recall | F-Score |
 |:--------------|:-----------|:------------|
 | 96.0%         | 93.6%      | 94.8%       |
 
   * **Attribute type**: 93.0%
   * **Attribute value**: 80.0%
+
 CLEAN:
+
 | Precision | Recall | F-Score |
 |:--------------|:-----------|:------------|
 | 80.1%         | 95.4%      | 87.0%       |
 
   * **Attribute type**: 95.0%
   * **Attribute value**: 91.0%
+
 IMPROVED:
+
 | Precision | Recall | F-Score |
 |:--------------|:-----------|:------------|
 | 97.4%         | 95.3%      | 96.4%       |
@@ -222,21 +228,27 @@ IMPROVED:
   * **Attribute value**: 92.0%
 
 ### TempEval 2 Chinese Original + CLEAN + IMPROVED Evaluation Corpora
+
 Original:
+
 | Precision | Recall | F-Score |
 |:--------------|:-----------|:------------|
 | 93.8%         | 87.5%      | 90.5%       |
 
   * **Attribute type**: 93.0%
   * **Attribute value**: 70.0%
+
 CLEAN:
+
 | Precision | Recall | F-Score |
 |:--------------|:-----------|:------------|
 | 62.4%         | 91.8%      | 74.3%       |
 
   * **Attribute type**: 96.0%
   * **Attribute value**: 89.0%
+
 IMPROVED:
+
 | Precision | Recall | F-Score |
 |:--------------|:-----------|:------------|
 | 95.8%         | 89.3%      | 92.4%       |
