@@ -15,7 +15,7 @@ This page contains the evaluation results of version 1.8 of **HeidelTime**.
 ### ACE Tern 2004 Training Corpus
 
 | | Precision | Recall | F-Score |
-|:|:--------------|:-----------|:------------|
+|:---|--------------:|-----------:|------------:|
 | Extraction (lenient) | 95.0%         | 78.9%      | 86.2%       |
 | Extraction (strict) | 86.5%         | 71.8%      | 78.5%       |
 | Normalization (value) | 87.0%         | 87.5%      | 87.3%       |
