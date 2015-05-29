@@ -16,11 +16,13 @@ In keeping an eye on having a highly performing analysis engine, evaluating it a
   * ACETern reader/writer to read and write the ACE Tern, timebank and wikiwars corpora (`de.unihd.dbs.uima.reader.aceternreader` and `de.unihd.dbs.uima.consumer.aceternwriter`), and
   * Tempeval2 reader/writer to read and write the Tempeval2 corpus (`de.unihd.dbs.uima.reader.tempeval2reader` and `de.unihd.dbs.uima.consumer.tempeval2writer`).
   * Tempeval3 reader/writer to read and write Tempeval3 corpus (`de.unihd.dbs.uima.reader.tempeval3reader` and `de.unihd.dbs.uima.consumer.tempeval3writer`)
+  * Eventi2014 reader/writer to read and write Eventi2014 challenge corpus (`de.unihd.dbs.uima.reader.eventi2014reader` and `de.unihd.dbs.uima.consumer.eventi2014writer`)
 
 Additionally, we have developed several UIMA annotators that provide vital preprocessing information for **HeidelTime**'s use. These provide tokenization, sentence tokenization and part of speech information to the pipeline.
-  * [TreeTaggerWrapper](TreeTaggerWrapper.md) (`de.unihd.dbs.uima.annotator.treetagger`)
-  * [JVnTextProWrapper](JVnTextProWrapper.md) (`de.unihd.dbs.uima.annotator.jvntextprowrapper`)
-  * [StanfordPOSTaggerWrapper](StanfordPOSTaggerWrapper.md) (`de.unihd.dbs.uima.annotator.stanfordtagger`)
+  * [[TreeTaggerWrapper]] (`de.unihd.dbs.uima.annotator.treetagger`)
+  * [[JVnTextProWrapper]] (`de.unihd.dbs.uima.annotator.jvntextprowrapper`)
+  * [[StanfordPOSTaggerWrapper]] (`de.unihd.dbs.uima.annotator.stanfordtagger`)
+  * [[HunPosTaggerWrapper]] (`hr.fer.zemris.takelab.uima.annotator.hunpos`)
 
 We have also developed an annotator that, if used after and based on **HeidelTime**'s results, discovers intervals between temporal expressions in documents.
   * IntervalTagger
@@ -52,6 +54,7 @@ As there are three major resource types that form part of **HeidelTime**'s core 
 
 A `GenericResourceManager` was constructed to take over reading of the resource files from the file system. `Manager` classes inheriting from the `GenericResourceManager` for _normalization_-, _repattern_- and _rule_-resources facilitate reading and aggregation of read information into data structures that can be accessed by **HeidelTime**'s programmatic logic.
 
+A more detailed description on how HeidelTime loads resources can be found in [[Developing-Resources]].
 
 ## (Sub-)Processors
 
