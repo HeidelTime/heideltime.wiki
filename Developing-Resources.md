@@ -2,8 +2,6 @@
 
 Author: Jannik Strötgen
 
-Date:   May 23, 2011
-
 eMail:  stroetgen@uni-hd.de
 
 
@@ -15,25 +13,35 @@ The details of HeidelTime are described in the paper "Multilingual and Cross-dom
 
 HeidelTime is a rule-based system and due to its architectural feature that the source code and the resources (patterns, normalization information, and rules) are strictly separated, one can simply develop resources for additional languages using HeidelTime's well-defined rule syntax. This rule syntax is described on this page.
 
-If you make any changes (e.g., when adding a pattern or normalization resource or an additional language) to the file structure in the resource folder, you have to update the file `/resources/used_resources.txt`. This can be done automatically using the script `printResourceInformation.sh`.
+### 1.1 Resource loading
 
+In HeidelTime 1.9, resource loading has been changed so that the previously necessary update of working resources via the `printResourceInformation` scripts is no longer needed.
+
+By default, the following order of looking for resources is used (in descending priority, i.e. higher places trump lower places).
+
+**HeidelTime Kit**:
+
+1. `heideltime-kit/resources/{german,english,...}`
+2. `heideltime-kit/class/{german,english,...}`
+
+** HeidelTime Standalone**:
+
+1. `heideltime-standalone/resources/{german,english,...}`
+2. `heideltime-standalone/de.unihd.dbs.heideltime.standalone.jar/{german,english,...}` (inside the .jar file)
 
 ## 2. HeidelTime's resources
 
 HeidelTime contains three different types of resources.
-  1. Pattern Resources
-> > Pattern Resources are used to create regular expressions, which can be accessed by any rule. This allows to use category names (e.g., "month") instead of listing all items every time the category is needed in a rule.
-  1. Normalization Resources
-> > Normalization resources contain normalized values of expressions included in the pattern resources. They correspond to the ISO format for temporal information.
-  1. Rule Resources
-> > Rule resources contain rules to identify and normalize temporal expressions.
+  1. **Pattern Resources**: Pattern Resources are used to create regular expressions, which can be accessed by any rule. This allows to use category names (e.g., "month") instead of listing all items every time the category is needed in a rule.
+  1. **Normalization Resources**: Normalization resources contain normalized values of expressions included in the pattern resources. They correspond to the ISO format for temporal information.
+  1. **Rule Resources**: Rule resources contain rules to identify and normalize temporal expressions.
 
-In all resource files of all types, you can add comments using `//`. All lines starting with `//` are ignored and not interpreted by HeidelTime's resource interpreter.
+In all resource files of all types, you can add comments using `//`. All lines starting with `//` are ignored and not interpreted by HeidelTime's resource parser.
 
 
 ## 3. Organization of resources
 
-The resources are organized in a directory structure. For every language, three directories are used representing the three resource types. Currently, HeidelTime contains resources for three languages, English, German and Dutch. Thus, the resources are organized in the following
+The resources are organized in a directory structure. For every language, three directories are used representing the three resource types. Thus, the resources are organized in the following
 directory structure:
 ```
 + heideltime-kit
@@ -47,6 +55,7 @@ directory structure:
     | + repattern
     | + rules
     + dutch
+    ...
 ```
 And so on. If you want to develop a resources for an additional language, create the same directory structure for the new language and copy all files of an existing language into the directories of the new language. Then, adapt all the pattern, normalization, and rule files.
 
@@ -64,7 +73,7 @@ March
 HeidelTime's resource interpreter reads the pattern resources and creates a regular expression for every pattern resource file:
 Thus, in this example the expression looks like this:
 ```
-reMontLong="(January|February|March)";
+reMonthLong="(January|February|March)"
 ```
 The pattern resources can be accessed in the rules as described below.
 
@@ -76,7 +85,7 @@ The normalization resources contain normalized values of expressions included in
 "February","02"
 "March","03"
 ```
-HeidelTime's resource interpreter reads the normalization resources and creates **HashMaps** for every file:
+HeidelTime's resource interpreter reads the normalization resources and creates HashMaps for every file:
 ```
 normMonth("January")="01"
 ```
