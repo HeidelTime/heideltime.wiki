@@ -2,9 +2,9 @@
 
 # Introduction
 
-On this page, you will find a description how to reproduce **HeidelTime**'s evaluation results reported in our papers listed on [project home](http://code.google.com/p/heideltime/).
+On this page, you will find a description how to reproduce **HeidelTime**'s evaluation results reported in our papers listed on [project home](https://github.com/HeidelTime/heideltime).
 
-To reproduce these evaluation results, download the UIMA **HeidelTime** kit archives ([link](http://code.google.com/p/heideltime/downloads/list)), and all other components needed to run **HeidelTime** in a UIMA pipeline (see the documentation of **HeidelTime** in the UIMA **HeidelTime** kit). Then proceed as follows.
+To reproduce these evaluation results, download the UIMA **HeidelTime** kit archives ([link](https://github.com/HeidelTime/heideltime/releases)), and all other components needed to run **HeidelTime** in a UIMA pipeline (see the documentation of **HeidelTime** in the UIMA **HeidelTime** kit). Then proceed as follows.
 
 
 ---
@@ -37,6 +37,7 @@ To have the evaluation run in an organized fashion, we'll first create a directo
     * **AncientTimes** (see our [download page](http://dbs.ifi.uni-heidelberg.de/index.php?id=form-downloads))
     * **WikiWarsHR** is publicly available from [here](http://takelab.fer.hr/data/wikiwarshr/)
     * **EVALITA 2014 Test** corpus is available upon request from the [EVENTI organizers](https://sites.google.com/site/eventievalita2014/data-tools).
+    * **TimeBankPT** is publicly available from [here](http://nlx-server.di.fc.ul.pt/~fcosta/TimeBankPT/)
   1. Download our preparation and evaluation scripts archive scripts.tar.gz/.zip (see our [download page](http://dbs.ifi.uni-heidelberg.de/index.php?id=form-downloads)) and extract them to EVALPATH, so that these scripts will reside in `EVALPATH/scripts/`.
 
 
@@ -56,6 +57,7 @@ Valid choices for CORPUS\_NAME:
   * Tern 2004 training data: `tern2004training`
   * Tern 2005 training data: `ace2005training`
   * TimeBank-1.2 corpus: `timebank12`
+  * TimeBankPT corpus: `timebankpt`
   * TempEval-2 corpora: `tempeval2eval`, `tempeval2train`, `tempeval2eval-es`, `tempeval2train-es`, `tempeval2eval-it`, `tempeval2train-it`, `tempeval2eval-cn`, `tempeval2train-cn`
   * WikiWars: `wikiwars`
   * TempEval-3: `te3platinum`
@@ -73,7 +75,7 @@ Valid choices for CORPUS\_NAME:
 
 Create UIMA workflows and save them in the `EVALPATH/uima_workflows/` folder.
 
-To create a UIMA workflow, use UIMA's collection processing engine (`runCPE.sh`). Then load the descriptor files of the corresponding components and set the paramters as described below. The components are all part of the UIMA **HeidelTime** kit. In order for the TreeTaggerWrapper Annotator to run, you will need to set up TreeTagger on your system. This is detailed in the project's [readme.txt](https://code.google.com/p/heideltime/source/browse/doc/readme.txt) file.
+To create a UIMA workflow, use UIMA's collection processing engine (`runCPE.sh`). Then load the descriptor files of the corresponding components and set the paramters as described below. The components are all part of the UIMA **HeidelTime** kit. In order for the TreeTaggerWrapper Annotator to run, you will need to set up TreeTagger on your system. This is detailed in the project's [readme.txt](https://github.com/HeidelTime/heideltime/blob/master/doc/readme.txt) file.
   * **Tern 2004 training data**
   
   save workflow as: `EVALPATH/uima_workflows/tern2004training_workflow.xml`
@@ -85,7 +87,6 @@ To create a UIMA workflow, use UIMA's collection processing engine (`runCPE.sh`)
       * Annotate\_tokens: `true`
       * Annotate\_partofspeech: `true`
       * Annotate\_sentences: `true`
-      * Improvegermansentences: `false`
       * Chinese Tokenizer Path: empty
     * Analysis Engine: HeidelTime
       * Language: `english`
@@ -109,7 +110,6 @@ To create a UIMA workflow, use UIMA's collection processing engine (`runCPE.sh`)
       * Annotate\_tokens: `true`
       * Annotate\_partofspeech: `true`
       * Annotate\_sentences: `true`
-      * Improvegermansentences: `false`
       * Chinese Tokenizer Path: empty
     * Analysis Engine: HeidelTime
       * Language: `english`
@@ -157,7 +157,6 @@ To create a UIMA workflow, use UIMA's collection processing engine (`runCPE.sh`)
       * Annotate\_tokens: `true`
       * Annotate\_partofspeech: `true`
       * Annotate\_sentences: `true`
-      * Improvegermansentences: `true`
       * Chinese Tokenizer Path: empty
     * Analysis Engine: HeidelTime
       * Language: `german`
@@ -181,7 +180,6 @@ To create a UIMA workflow, use UIMA's collection processing engine (`runCPE.sh`)
       * Annotate\_tokens: `true`
       * Annotate\_partofspeech: `true`
       * Annotate\_sentences: `true`
-      * Improvegermansentences: `false`
       * Chinese Tokenizer Path: empty
     * Analysis Engine: HeidelTime
       * Language: `english`
@@ -205,7 +203,6 @@ To create a UIMA workflow, use UIMA's collection processing engine (`runCPE.sh`)
       * Annotate\_tokens: `true`
       * Annotate\_partofspeech: `true`
       * Annotate\_sentences: `true`
-      * Improvegermansentences: `false`
       * Chinese Tokenizer Path: empty
     * Analysis Engine: HeidelTime
       * Language: `spanish`
@@ -229,7 +226,6 @@ To create a UIMA workflow, use UIMA's collection processing engine (`runCPE.sh`)
       * Annotate\_tokens: `true`
       * Annotate\_partofspeech: `true`
       * Annotate\_sentences: `true`
-      * Improvegermansentences: `false`
       * Chinese Tokenizer Path: empty
     * Analysis Engine: HeidelTime
       * Language: `french`
@@ -253,7 +249,6 @@ To create a UIMA workflow, use UIMA's collection processing engine (`runCPE.sh`)
       * Annotate\_tokens: `true`
       * Annotate\_partofspeech: `true`
       * Annotate\_sentences: `true`
-      * Improvegermansentences: `false`
       * Chinese Tokenizer Path: empty
     * Analysis Engine: HeidelTime
       * Language: `italian`
@@ -277,7 +272,6 @@ To create a UIMA workflow, use UIMA's collection processing engine (`runCPE.sh`)
       * Annotate\_tokens: `true`
       * Annotate\_partofspeech: `true`
       * Annotate\_sentences: `true`
-      * Improvegermansentences: `false`
       * Chinese Tokenizer Path: empty
     * Analysis Engine: HeidelTime
       * Language: `dutch`
@@ -444,7 +438,6 @@ To create a UIMA workflow, use UIMA's collection processing engine (`runCPE.sh`)
       * Annotate\_tokens: `true`
       * Annotate\_partofspeech: `true`
       * Annotate\_sentences: `true`
-      * Improvegermansentences: `false`
       * Chinese Tokenizer Path: empty
     * Analysis Engine: HeidelTime
       * Language: `english`
@@ -469,7 +462,6 @@ To create a UIMA workflow, use UIMA's collection processing engine (`runCPE.sh`)
       * Annotate\_tokens: `false`
       * Annotate\_partofspeech: `true`
       * Annotate\_sentences: `false`
-      * Improvegermansentences: `false`
       * Chinese Tokenizer Path: empty
     * Analysis Engine: HeidelTime
       * Language: `english`
@@ -494,7 +486,6 @@ To create a UIMA workflow, use UIMA's collection processing engine (`runCPE.sh`)
       * Annotate\_tokens: `false`
       * Annotate\_partofspeech: `true`
       * Annotate\_sentences: `false`
-      * Improvegermansentences: `false`
       * Chinese Tokenizer Path: empty
     * Analysis Engine: HeidelTime
       * Language: `spanish`
@@ -519,7 +510,6 @@ To create a UIMA workflow, use UIMA's collection processing engine (`runCPE.sh`)
       * Annotate\_tokens: `false`
       * Annotate\_partofspeech: `true`
       * Annotate\_sentences: `false`
-      * Improvegermansentences: `false`
       * Chinese Tokenizer Path: empty
     * Analysis Engine: HeidelTime
       * Language: `italian`
@@ -542,7 +532,6 @@ To create a UIMA workflow, use UIMA's collection processing engine (`runCPE.sh`)
       * Annotate\_tokens: `true`
       * Annotate\_partofspeech: `true`
       * Annotate\_sentences: `true`
-      * Improvegermansentences: `false`
       * Chinese Tokenizer Path: empty
     * Analysis Engine: HeidelTime
       * Language: `italian`
@@ -565,7 +554,6 @@ To create a UIMA workflow, use UIMA's collection processing engine (`runCPE.sh`)
       * Annotate\_tokens: `true`
       * Annotate\_partofspeech: `true`
       * Annotate\_sentences: `true`
-      * Improvegermansentences: `false`
       * Chinese Tokenizer Path: empty
     * Analysis Engine: HeidelTime
       * Language: `italian`
@@ -590,7 +578,6 @@ To create a UIMA workflow, use UIMA's collection processing engine (`runCPE.sh`)
       * Annotate\_tokens: `false`
       * Annotate\_partofspeech: `true`
       * Annotate\_sentences: `false`
-      * Improvegermansentences: `false`
       * Chinese Tokenizer Path: empty
     * Analysis Engine: HeidelTime
       * Language: `chinese`
@@ -615,7 +602,6 @@ To create a UIMA workflow, use UIMA's collection processing engine (`runCPE.sh`)
       * Annotate\_tokens: `false`
       * Annotate\_partofspeech: `true`
       * Annotate\_sentences: `false`
-      * Improvegermansentences: `false`
       * Chinese Tokenizer Path: empty
     * Analysis Engine: HeidelTime
       * Language: `chinese`
@@ -640,7 +626,6 @@ To create a UIMA workflow, use UIMA's collection processing engine (`runCPE.sh`)
       * Annotate\_tokens: `false`
       * Annotate\_partofspeech: `true`
       * Annotate\_sentences: `false`
-      * Improvegermansentences: `false`
       * Chinese Tokenizer Path: empty
     * Analysis Engine: HeidelTime
       * Language: `chinese`
@@ -665,7 +650,6 @@ To create a UIMA workflow, use UIMA's collection processing engine (`runCPE.sh`)
       * Annotate\_tokens: `false`
       * Annotate\_partofspeech: `true`
       * Annotate\_sentences: `false`
-      * Improvegermansentences: `false`
       * Chinese Tokenizer Path: empty
     * Analysis Engine: HeidelTime
       * Language: `chinese`
@@ -690,7 +674,6 @@ To create a UIMA workflow, use UIMA's collection processing engine (`runCPE.sh`)
       * Annotate\_tokens: `false`
       * Annotate\_partofspeech: `true`
       * Annotate\_sentences: `false`
-      * Improvegermansentences: `false`
       * Chinese Tokenizer Path: empty
     * Analysis Engine: HeidelTime
       * Language: `chinese`
@@ -715,7 +698,6 @@ To create a UIMA workflow, use UIMA's collection processing engine (`runCPE.sh`)
       * Annotate\_tokens: `false`
       * Annotate\_partofspeech: `true`
       * Annotate\_sentences: `false`
-      * Improvegermansentences: `false`
       * Chinese Tokenizer Path: empty
     * Analysis Engine: HeidelTime
       * Language: `chinese`
@@ -739,7 +721,6 @@ To create a UIMA workflow, use UIMA's collection processing engine (`runCPE.sh`)
       * Annotate\_tokens: `true`
       * Annotate\_partofspeech: `true`
       * Annotate\_sentences: `true`
-      * Improvegermansentences: `false`
       * Chinese Tokenizer Path: empty
     * Analysis Engine: HeidelTime
       * Language: `english`
@@ -763,7 +744,6 @@ To create a UIMA workflow, use UIMA's collection processing engine (`runCPE.sh`)
       * Annotate\_tokens: `true`
       * Annotate\_partofspeech: `true`
       * Annotate\_sentences: `true`
-      * Improvegermansentences: `true`
       * Chinese Tokenizer Path: empty
     * Analysis Engine: HeidelTime
       * Language: `german`
@@ -832,7 +812,6 @@ To create a UIMA workflow, use UIMA's collection processing engine (`runCPE.sh`)
       * Annotate\_tokens: `true`
       * Annotate\_partofspeech: `true`
       * Annotate\_sentences: `true`
-      * Improvegermansentences: `false`
       * Chinese Tokenizer Path: empty
     * Analysis Engine: HeidelTime
       * Language: `englishcoll`
@@ -856,7 +835,6 @@ To create a UIMA workflow, use UIMA's collection processing engine (`runCPE.sh`)
       * Annotate\_tokens: `true`
       * Annotate\_partofspeech: `true`
       * Annotate\_sentences: `true`
-      * Improvegermansentences: `false`
       * Chinese Tokenizer Path: empty
     * Analysis Engine: HeidelTime
       * Language: `englishsci`
@@ -880,7 +858,6 @@ To create a UIMA workflow, use UIMA's collection processing engine (`runCPE.sh`)
       * Annotate\_tokens: `true`
       * Annotate\_partofspeech: `true`
       * Annotate\_sentences: `true`
-      * Improvegermansentences: `false`
       * Chinese Tokenizer Path: empty
     * Analysis Engine: HeidelTime
       * Language: `italian`
@@ -903,7 +880,6 @@ To create a UIMA workflow, use UIMA's collection processing engine (`runCPE.sh`)
       * Annotate\_tokens: `true`
       * Annotate\_partofspeech: `true`
       * Annotate\_sentences: `true`
-      * Improvegermansentences: `false`
       * Chinese Tokenizer Path: empty
     * Analysis Engine: HeidelTime
       * Language: `english`
@@ -926,7 +902,6 @@ To create a UIMA workflow, use UIMA's collection processing engine (`runCPE.sh`)
       * Annotate\_tokens: `true`
       * Annotate\_partofspeech: `true`
       * Annotate\_sentences: `true`
-      * Improvegermansentences: `false`
       * Chinese Tokenizer Path: empty
     * Analysis Engine: HeidelTime
       * Language: `spanish`
@@ -949,7 +924,6 @@ To create a UIMA workflow, use UIMA's collection processing engine (`runCPE.sh`)
       * Annotate\_tokens: `true`
       * Annotate\_partofspeech: `true`
       * Annotate\_sentences: `true`
-      * Improvegermansentences: `false`
       * Chinese Tokenizer Path: empty
     * Analysis Engine: HeidelTime
       * Language: `french`
@@ -962,6 +936,28 @@ To create a UIMA workflow, use UIMA's collection processing engine (`runCPE.sh`)
     * CAS Consumer: TempEval-3 Writer
       * Output Directory: `EVALPATH/uima_output/timebank-fr`
 
+  * **TimeBankPT 1.0**
+  
+  save workflow as: `EVALPATH/uima_workflows/timebankpt-test_workflow.xml`
+    * Collection Reader: TempEval-3 Reader
+      * Input Directory: `EVALPATH/corpora/TimeBankPT/test-te3style/`
+    * Analysis Engine: TreeTaggerWrapper
+      * Language: `portuguese`
+      * Annotate\_tokens: `true`
+      * Annotate\_partofspeech: `true`
+      * Annotate\_sentences: `true`
+      * Chinese Tokenizer Path: empty
+    * Analysis Engine: HeidelTime
+      * Language: `portuguese`
+      * Date: `true`
+      * Time: `true`
+      * Duration: `true`
+      * Set: `true`
+      * Type: `news`
+      * Convert Durations: `true`
+    * CAS Consumer: TempEval-3 Writer
+      * Output Directory: `EVALPATH/uima_output/timebankpt-test`
+
   * **EVALITA 2014 Test**
   
   save workflow as: `EVALPATH/uima_workflows/evalita-taskA_workflow.xml`
@@ -972,7 +968,6 @@ To create a UIMA workflow, use UIMA's collection processing engine (`runCPE.sh`)
       * Annotate\_tokens: `false`
       * Annotate\_partofspeech: `true`
       * Annotate\_sentences: `false`
-      * Improvegermansentences: `false`
       * Chinese Tokenizer Path: empty
     * Analysis Engine: HeidelTime
       * Language: `italian`
@@ -1083,6 +1078,10 @@ Go to `EVALPATH/scripts/` and run the corresponding script depending on the corp
   * **French TimeBank 1.1**
 ```
     bash evaluate_corpus_tempeval3style.sh timebank-fr EVALPATH
+```
+  * **TimeBankPT 1.0**
+```
+    bash evaluate_corpus_tempeval3style.sh timebankpt-test EVALPATH
 ```
   * **EVALITA 2014 Test**
 ```
