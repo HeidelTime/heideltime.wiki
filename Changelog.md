@@ -1,6 +1,6 @@
 # Changelog
 
-### Version 1.8 (HeidelTime/heideltime@b9c583286d370e729d43a59dcfbf10ae69de1900)
+### Version 1.8 (b9c583286d370e729d43a59dcfbf10ae69de1900)
 
   * fixed: Italian resources have received a major overhaul `[`Resources`]`
   * added: Support for Croatian (thanks to Luka Skukan), including a wrapper for the hunpos preprocessing tool `[`Resources`]`
