@@ -9,13 +9,13 @@
   * fixed: various minor bugfixes in the TreeTaggerWrapper and Standalone code
   * fixed: Some code pertaining to the invocation of Processors `[`Core`]`
 
-### Version 1.7 (8d11b8f5f37f)
+### Version 1.7 (5ca451faa168fe9138aa62b342c1a66e4e6459c5)
 
   * added: Support for calculation of BC and AD dates, and dates close to the year 0, including Arabic, Dutch, English, French, German, Italian, Spanish, Vietnamese language resources.
   * added: A preliminary version of Elena Klyachko's Russian resources `[`Resources`]`
   * fixed: A minor issue with parameter files in TreeTaggerWrapper `[`Core`]`
 
-### Version 1.6 (83d785e4ce5e)
+### Version 1.6 (d592d1937b7d62146752b712105974e19691a106)
 
   * added: Chinese resources, support in TreeTaggerWrapper as well as the TempEval-2 Reader and Standalone version
   * added: Better handling of overlapping temporal expressions `[`Core`]`
@@ -24,7 +24,7 @@
   * fixed: Various minor improvements in the resources for all languages `[`Resources`]`
   * fixed: Some minor fixes for resource recognition in Standalone `[`Standalone`]`
 
-### Version 1.5 (0e374f29f3e9)
+### Version 1.5 (183643e61454722aca168275af02e2bdbda70e4f)
 
   * added: French resources, kindly provided by Véronique Moriceau of the LIMSI-CNRS `[`Resources`]`
   * added: Support for the IntervalTagger in HeidelTime Standalone `[`Standalone`]`
@@ -33,11 +33,11 @@
   * fixed: Improvements in German, English and Vietnamese resources `[`Resources`]`
   * added: Rudimentary Maven support `[`Meta`]`
 
-### Version 1.4.1 (676009ca8119)
+### Version 1.4.1 (07c89a5e3bdc83516facdf1c582c69e0ec8b2b52)
 
   * fixed: A bug that would prevent HeidelTime Standalone from loading resources under Windows `[`Standalone`]`
 
-### Version 1.4 (8f7fb11e0052)
+### Version 1.4 (07c89a5e3bdc83516facdf1c582c69e0ec8b2b52)
 
   * added: Support for Spanish and Arabic document processing via standalone `[`Standalone`]`
   * added: Some more error handling for unexpected user input `[`Core`]`
@@ -48,7 +48,7 @@
   * fixed: Erroneous normalization of underspecified centuries; it now works according to the TIMEX standard `[`Resources`]`
   * fixed: The Windows `printResourceInformation.bat` script now works with paths that contain spaces `[`Resources`]`
 
-### Version 1.3 (79aa71332497)
+### Version 1.3 (1d2fdfa6098528cfede8b19411ee7ceb24d724ed)
 
   * added: Resources for Spanish, Italian, Vietnamese and Arabic `[`Resources`]`
   * added: TreeTaggerWrapper, a sentence-tokenization, word-tokenization and part of speech tagging wrapper for the popular TreeTagger. It replaces the DKPro Analysis Engines as preprocessing component.
@@ -75,30 +75,30 @@
   * fixed: A bug where when you used the HeidelTime standalone version programmatically, the OutputType would be ignored (issue 7 (on Google Code)) `[`Standalone`]`
   * fixed: Several things in a lot of places that made it hard to use HeidelTimeStandalone programmatically (i.a. issue 6 (on Google Code)) `[`Standalone`]`
 
-### Version 1.2 (66d53ffd449d)
+### Version 1.2 (f1b7a4f7daa62e2f07234b88a29fdf1e61e308c5)
 
   * added: links to the journal paper to the readme file
   * fixed: TIMEX3 SET expressions not being translated to TIMEX2 expresions correctly `[`ACETernWriter`]`
   * removed: dead code
 
-### Version 1.1 (55cd93c1bbca)
+### Version 1.1 (f814184d91aac73f0c30362ff35eaedccc5fb237)
 
   * added: support code and english resources for two additional domains: COLLOQUIAL and SCIENTIFIC
   * fixed: an incorrect DCT recognition regex
   * fixed: standalone not recognizing parameters when not all upper case
 
-### Version 1.0 (82f25f0e2dc5)
+### Version 1.0 (7dc7ab5dd151bae3dfda6df4e3726b7018f0c24e)
 
   * conducted major code overhaul, mostly modularization-based refactoring
   * merged the previously independent heideltime-standalone project into the kit repository
   * fixed: made logger message source more apparent
 
-### Version 0 (41421a5ee0a7)
+### Version 0 (38cad568df816706787b50bd78754eeb803640f8)
 
   * added: support to read the ACE Tern 2005 Corpus
   * fixed: regex recognitions of strings in the form of "1995-1996"
   * added: recognition logic for holidays together with english and german resources
 
-### Initial Version (c00a05746254)
+### Initial Version (8a1262f7dd8795234c46f8af9c28a749e881563f)
 
 This release represents the state of HeidelTime's development before the use of a revision control system; i.e., the version, which was available from the dbs.ifi.uni-heidelberg.de page.
