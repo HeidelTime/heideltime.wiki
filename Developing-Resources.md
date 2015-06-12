@@ -1,13 +1,12 @@
 # Table of contents
-* [DEVELOPING RESOURCES FOR HEIDELTIME](#developing-resources-for-heideltime)
-  * [1. Introduction](#1-introduction)
-  * [1.1 Resource loading](#11-resource-loading)
-  * [2. HeidelTime's resources](#2-heideltimes-resources)
-  * [3. Organization of resources](#3-organization-of-resources)
-  * [4. Details on resources](#4-details-on-resources)
-  * [4.1 Details on pattern resources](#41-details-on-pattern-resources)
-  * [4.2 Details on normalization resources](#42-details-on-normalization-resources)
-  * [4.3 Details on rule resources](#43-details-on-rule-resources)
+* [Introduction](#introduction)
+  * [Resource loading](#resource-loading)
+* [HeidelTime's resources](#heideltimes-resources)
+* [Organization of resources](#organization-of-resources)
+* [Details on resources](#details-on-resources)
+  * [Details on pattern resources](#details-on-pattern-resources)
+  * [Details on normalization resources](#details-on-normalization-resources)
+  * [Details on rule resources](#details-on-rule-resources)
   * [Simple example rule 1](#simple-example-rule-1)
   * [Simple example rule 2](#simple-example-rule-2)
   * [Complex rule 1](#complex-rule-1)
@@ -16,7 +15,7 @@
   * [Underspecified and relative expressions](#underspecified-and-relative-expressions)
   * [Relative rule 1](#relative-rule-1)
   * ["Empty" annotations](#empty-annotations)
-  * [References](#references)
+* [References](#references)
 
 <!--- END OF TOC -->
 Author: Jannik Strötgen
