@@ -19,8 +19,6 @@
   * [References](#references)
 
 <!--- END OF TOC -->
-# DEVELOPING RESOURCES FOR HEIDELTIME
-
 Author: Jannik Strötgen
 
 eMail:  stroetgen@uni-hd.de
@@ -28,13 +26,13 @@ eMail:  stroetgen@uni-hd.de
 
 
 
-## 1. Introduction
+## Introduction
 
 The details of HeidelTime are described in the paper "Multilingual and Cross-domain Temporal Tagging", which is now published and [available online](http://www.springerlink.com/content/64767752451075k8/). Nevertheless, we present a short description here. For details, please have a look in the paper.
 
 HeidelTime is a rule-based system and due to its architectural feature that the source code and the resources (patterns, normalization information, and rules) are strictly separated, one can simply develop resources for additional languages using HeidelTime's well-defined rule syntax. This rule syntax is described on this page.
 
-### 1.1 Resource loading
+### Resource loading
 
 In HeidelTime 1.9, resource loading has been changed so that the previously necessary update of working resources via the `printResourceInformation` scripts is no longer needed.
 
@@ -50,7 +48,7 @@ By default, the following order of looking for resources is used (in descending 
 1. `heideltime-standalone/resources/{german,english,...}`
 2. `heideltime-standalone/de.unihd.dbs.heideltime.standalone.jar/{german,english,...}` (inside the .jar file)
 
-## 2. HeidelTime's resources
+## HeidelTime's resources
 
 HeidelTime contains three different types of resources.
   1. **Pattern Resources**: Pattern Resources are used to create regular expressions, which can be accessed by any rule. This allows to use category names (e.g., "month") instead of listing all items every time the category is needed in a rule.
@@ -60,7 +58,7 @@ HeidelTime contains three different types of resources.
 In all resource files of all types, you can add comments using `//`. All lines starting with `//` are ignored and not interpreted by HeidelTime's resource parser.
 
 
-## 3. Organization of resources
+## Organization of resources
 
 The resources are organized in a directory structure. For every language, three directories are used representing the three resource types. Thus, the resources are organized in the following
 directory structure:
@@ -81,9 +79,9 @@ directory structure:
 And so on. If you want to develop a resources for an additional language, create the same directory structure for the new language and copy all files of an existing language into the directories of the new language. Then, adapt all the pattern, normalization, and rule files.
 
 
-## 4. Details on resources
+## Details on resources
 
-### 4.1 Details on pattern resources
+### Details on pattern resources
 
 The pattern resources contain one expression per line. Assume the resource `reMonthLong` contains the following three lines, only:
 ```
@@ -98,7 +96,7 @@ reMonthLong="(January|February|March)"
 ```
 The pattern resources can be accessed in the rules as described below.
 
-### 4.2 Details on normalization resources
+### Details on normalization resources
 
 The normalization resources contain normalized values of expressions included in the pattern resources. E.g., for the pattern resource `reMonthLong`, there is a normalization resource called `normMonth`. Note that not all pattern resources need an own normalization resource.
 ```
@@ -113,7 +111,7 @@ normMonth("January")="01"
 The normalization resources can be accessed in the rules as described below.
 
 
-### 4.3 Details on rule resources
+### Details on rule resources
 
 The rule resources contain rules for the extraction and the normalization of temporal expressions. There is one file for every type (date, time, duration, and set; see TimeML for details `[`1`]`).
 Every rule contains at least the following three parts:
