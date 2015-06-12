@@ -1,5 +1,15 @@
 # Changelog
 
+### Version 1.9 ()
+
+  * added: Support for Estonian `[`Resources`]`
+  * added: Support for Portuguese (thanks to Zunsik Lim) `[`Resources`]`
+  * added: Resource loading is now easier and and looks in multiple places `[`Core`]`
+  * fixed: StanfordPOSTaggerWrapper would not accept URLs as model (#26) `[`Core`]`
+  * fixed: A bug where pattern replacing in rules would mangle some patterns `[`Core`]`
+  * fixed: Lots of improvements to German and English resources `[`Resources`]`
+  * fixed: Minor improvements for almost all other languages `[`Resources`]`
+
 ### Version 1.8 (b9c583286d370e729d43a59dcfbf10ae69de1900)
 
   * fixed: Italian resources have received a major overhaul `[`Resources`]`
