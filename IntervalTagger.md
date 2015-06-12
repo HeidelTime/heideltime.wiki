@@ -1,3 +1,9 @@
+# Table of contents
+* [Introduction](#introduction)
+* [Language support](#language-support)
+* [Configuration for the UIMA pipeline](#configuration-for-the-uima-pipeline)
+
+<!--- END OF TOC -->
 
 
 

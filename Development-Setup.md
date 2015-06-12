@@ -1,3 +1,12 @@
+# Table of contents
+* [Introduction](#introduction)
+* [Eclipse IDE](#eclipse-ide)
+* [Repository](#repository)
+* [Project parameters](#project-parameters)
+* [Finishing touches](#finishing-touches)
+* [Further reading](#further-reading)
+
+<!--- END OF TOC -->
 
 
 # Introduction

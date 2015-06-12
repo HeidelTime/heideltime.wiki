@@ -1,3 +1,7 @@
+# Table of contents
+* [Chinese processing under Windows](#chinese-processing-under-windows)
+
+<!--- END OF TOC -->
 #Frequently asked questions
 
 This page contains frequently asked questions as well as notes about how HeidelTime functions.

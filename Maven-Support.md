@@ -1,3 +1,8 @@
+# Table of contents
+* [Introduction](#introduction)
+* [Dependencies](#dependencies)
+
+<!--- END OF TOC -->
 
 
 

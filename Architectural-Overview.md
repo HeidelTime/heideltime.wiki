@@ -1,3 +1,14 @@
+# Table of contents
+* [Introduction](#introduction)
+* [UIMA interface](#uima-interface)
+* [HeidelTime Standalone](#heideltime-standalone)
+* [HeidelTime's architectural concepts](#heideltimes-architectural-concepts)
+  * [Resource handling](#resource-handling)
+  * [(Sub-)Processors](#subprocessors)
+  * [Example: HolidayProcessor](#example-holidayprocessor)
+  * [Utilities](#utilities)
+
+<!--- END OF TOC -->
 
 
 

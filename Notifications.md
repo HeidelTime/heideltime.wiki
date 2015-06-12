@@ -1,3 +1,12 @@
+# Table of contents
+* [December 8, 2014](#december-8-2014)
+* [May 27, 2014](#may-27-2014)
+* [April 4, 2014](#april-4-2014)
+* [September 18, 2013](#september-18-2013)
+* [July 2, 2013](#july-2-2013)
+* [April 18, 2013](#april-18-2013)
+
+<!--- END OF TOC -->
 # December 8, 2014
 
 Dear HeidelTime users,

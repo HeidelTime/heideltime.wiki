@@ -1,3 +1,12 @@
+# Table of contents
+* [Introduction](#introduction)
+* [Preparation of folder structure](#preparation-of-folder-structure)
+* [Preparation of corpora](#preparation-of-corpora)
+* [Create UIMA workflows](#create-uima-workflows)
+* [Run UIMA workflows](#run-uima-workflows)
+* [Compare results](#compare-results)
+
+<!--- END OF TOC -->
 
 
 # Introduction

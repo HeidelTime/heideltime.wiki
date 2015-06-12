@@ -1,3 +1,9 @@
+# Table of contents
+* [Introduction and Requirements](#introduction-and-requirements)
+* [Environment setup](#environment-setup)
+* [Configuration for the UIMA pipeline](#configuration-for-the-uima-pipeline)
+
+<!--- END OF TOC -->
 
 
 
