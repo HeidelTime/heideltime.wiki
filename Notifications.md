@@ -1,4 +1,5 @@
 # Table of contents
+* [June 16, 2015] (#june-16-2015)
 * [December 8, 2014](#december-8-2014)
 * [May 27, 2014](#may-27-2014)
 * [April 4, 2014](#april-4-2014)
@@ -7,6 +8,41 @@
 * [April 18, 2013](#april-18-2013)
 
 <!--- END OF TOC -->
+
+# June 16, 2015
+
+Dear HeidelTime users,
+
+We are happy to announce the release of version 1.9 of our multilingual, cross-domain temporal tagger HeidelTime.
+
+First of all, please note that HeidelTime is now on GitHub:
+https://github.com/HeidelTime/heideltime/ -- we are thus using Git instead of Mercurial.
+
+Downloads can be found here:
+https://github.com/HeidelTime/heideltime/releases
+
+There are two major additions to HeidelTime:
+- Support for Estonian
+- Support for Portuguese (special thanks to Zunsik Lim)
+
+Note that while we report evaluation results on the Portuguese TimeBank corpus on our evaluation results wiki page, Estonian has not yet been evaluated extensively.
+
+Further changes are:
+- Lots of improvements to German and English resources based on an analysis of parallel corpora
+- Minor improvements for almost all other languages
+- Several bug fixes
+
+If you want to know more about HeidelTime and temporal tagging in general, you may want to read (parts of) my thesis ;-)
+http://archiv.ub.uni-heidelberg.de/volltextserver/18357/1/thesis.pdf
+
+We appreciate your interest and feedback.
+
+Best Regards,
+The HeidelTime Team
+https://github.com/HeidelTime/heideltime/
+Twitter: @HeidelTime (https://twitter.com/heideltime)
+
+
 # December 8, 2014
 
 Dear HeidelTime users,
