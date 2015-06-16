@@ -75,7 +75,6 @@ SHA: 07c89a5
 
   * added: Support for Spanish and Arabic document processing via standalone `[`Standalone`]`
   * added: Some more error handling for unexpected user input `[`Core`]`
-
   * fixed: Made fixes and alterations to Spanish, Italian, German, Vietnamese and Arabic resources `[`Resources`]`
   * fixed: A bug where underspecified centuries ("UNDEF-century") in resources would break processing `[`Core`]`
   * fixed: Made several improvements to the StanfordPOSTagger to work with more unconventional documents
@@ -97,7 +96,6 @@ SHA: 1d2fdfa
   * added: A descriptor parameter as well as command line switch (-locale) to specify a locale for HeidelTime to base relative date calculation on (issue 1 (on Google Code)) `[`Core/Standalone`]`
   * added: setenv and printResourceInformation batch files for Windows
   * added: An optional setting in the ACETernWriter descriptor to prevent conversion from Timex3 to Timex2
-
   * fixed: Charset in Dutch resources `[`Resources`]`
   * fixed: Behaviour when non-hardcoded languages are supplied: The resource folder is assumed to be the name of the language `[`Core`]`
   * fixed: Token boundary detection `[`Core`]`
