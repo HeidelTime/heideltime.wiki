@@ -313,7 +313,7 @@ IMPROVED:
 | | Precision | Recall | F-Score |
 |:-----|:--------------|:-----------|:------------|
 | Extraction (lenient) | 98.3%         | 86.1%      | 91.8%       |
-| Extraction (strict) | 98.3%         | 81.8%      | 87.2%       |
+| Extraction (strict) | 93.3%         | 81.8%      | 87.2%       |
 | Normalization (value) | 90.5%         | 91.1%      | 90.8%       |
 | Extraction & Normalization (lenient + VAL) | 89.0%         | 78.0%      | 83.1%       |
 | Extraction & Normalization (strict + VAL) | 85.9%         | 75.3%      | 80.2%       |
