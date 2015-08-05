@@ -445,7 +445,7 @@ IMPROVED:
 | Strict extraction/normalization | 79.0%      | 85.1%         | 82.0%       | 78.5%   | 71.0%    |
 | Relaxed extraction/normalization | 86.1%      | 92.7%         | 89.3%       | 84.0%   | 75.0%    |
 
-### Portuguese TimeBank 1.0 Corpus
+### Portuguese TimeBank 1.0 Corpus (test subset)
 
 | | Precision | Recall | F-Score |
 |:-----|:--------------|:-----------|:------------|
