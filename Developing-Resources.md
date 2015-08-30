@@ -44,7 +44,7 @@ By default, the following order of looking for resources is used (in descending 
 
 **HeidelTime Standalone**:
 
-1. `heideltime-standalone/resources/{german,english,...}`
+1. `heideltime-standalone/{german,english,...}`
 2. `heideltime-standalone/de.unihd.dbs.heideltime.standalone.jar/{german,english,...}` (inside the .jar file)
 
 ## HeidelTime's resources
