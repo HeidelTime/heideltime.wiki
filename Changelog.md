@@ -1,5 +1,6 @@
 # Table of contents
 * [Changelog](#changelog)
+  * [Version 2.0](#version-20)
   * [Version 1.9](#version-19)
   * [Version 1.8](#version-18)
   * [Version 1.7](#version-17)
@@ -16,6 +17,12 @@
 
 <!--- END OF TOC -->
 # Changelog
+
+### Version 2.0
+
+  * added: automatically-created resources for 200+ languages `[`Resources`]`
+  * added: AllLanguagesTokenizer, a simple, generic, whitespace-based tokenizer that can be used with all languages
+  * fixed: Minor rule improvements for some languages `[`Resources`]`
 
 ### Version 1.9
 SHA: d50e129

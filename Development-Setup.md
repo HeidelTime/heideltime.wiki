@@ -13,7 +13,7 @@
 
 In this section, we will detail how to set up the working development environment you will need in order to participate in the development of **HeidelTime**.
 
-As **HeidelTime** is written entirely in Java, and [Eclipse](http://eclipse.org/) is the most popular Java IDE, we will focus on setting you up with this particular IDE. If you choose to use a different IDE, you should be able to implement our instructions relatively easily in an analogous fashion in that IDE.
+As **HeidelTime** is written entirely in Java, and [Eclipse](http://eclipse.org/) is the most popular Java IDE, we will focus on setting you up with this particular IDE. If you choose to use a different IDE, you should be able to implement our instructions relatively easy in an analogous fashion in that IDE.
 
 By the end of this tutorial, you should have a working copy of **HeidelTime** in your IDE and should be able to start implementing changes or features to **HeidelTime**.
 

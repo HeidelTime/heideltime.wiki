@@ -1,5 +1,6 @@
 # Table of contents
 * [Introduction](#introduction)
+  * [Hand-crafted and automatically created resources](#handcrafted-and-automatically-created-resources)
   * [Resource loading](#resource-loading)
 * [HeidelTime's resources](#heideltimes-resources)
 * [Organization of resources](#organization-of-resources)
@@ -27,9 +28,13 @@ eMail:  stroetgen@uni-hd.de
 
 ## Introduction
 
-The details of HeidelTime are described in the paper "Multilingual and Cross-domain Temporal Tagging", which is now published and [available online](http://www.springerlink.com/content/64767752451075k8/). Nevertheless, we present a short description here. For details, please have a look in the paper.
+The details of HeidelTime are described in the paper "Multilingual and Cross-domain Temporal Tagging", which is now published and [available online](http://www.springerlink.com/content/64767752451075k8/). Nevertheless, we present a short description here. For details, please have a look in the paper or .
 
 HeidelTime is a rule-based system and due to its architectural feature that the source code and the resources (patterns, normalization information, and rules) are strictly separated, one can simply develop resources for additional languages using HeidelTime's well-defined rule syntax. This rule syntax is described on this page.
+
+### Hand-crafted and automatically created resources
+
+HeidelTime 2.0 contains manually created resources for 13 languages and automatically created resources for more than 200 languages. Note that the automatically created resources result in lower extraction and normalization quality than manually developed ones. However, for many languages, temporal tagging has never been addressed before and thus HeidelTime can be considered as baseline temporal tagger for all these languages. If you want to build HeidelTime resources for a not yet manually addressed language (e.g., Swedish), you can use the automatically created resources (auto-swedish) as a starting point.
 
 ### Resource loading
 

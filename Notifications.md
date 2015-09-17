@@ -1,5 +1,5 @@
 # Table of contents
-* [June 16, 2015] (#june-16-2015)
+* [June 16, 2015](#june-16-2015)
 * [December 8, 2014](#december-8-2014)
 * [May 27, 2014](#may-27-2014)
 * [April 4, 2014](#april-4-2014)
