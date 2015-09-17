@@ -19,6 +19,7 @@
 # Changelog
 
 ### Version 2.0
+SHA: b9248e0
 
   * added: automatically-created resources for 200+ languages `[`Resources`]`
   * added: AllLanguagesTokenizer, a simple, generic, whitespace-based tokenizer that can be used with all languages
