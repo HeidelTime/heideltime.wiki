@@ -1,4 +1,5 @@
 # Table of contents
+* [September 19, 2015](#september-19-2015)
 * [June 16, 2015](#june-16-2015)
 * [December 8, 2014](#december-8-2014)
 * [May 27, 2014](#may-27-2014)
@@ -8,6 +9,27 @@
 * [April 18, 2013](#april-18-2013)
 
 <!--- END OF TOC -->
+
+# September 19, 2015
+
+Dear HeidelTime users,
+
+We are happy to announce the release of version 2.0 of our multilingual, cross-domain temporal tagger HeidelTime.
+HeidelTime is on GitHub: https://github.com/HeidelTime/heideltime/
+Downloads can be found here: https://github.com/HeidelTime/heideltime/releases
+The most important news is that we worked on an approach to automatically create language resources for basically all languages in the world. Thus, in addition to hand-crafted language resources for 13 languages, HeidelTime 2.0 also contains automatically created resources for 200+ languages.
+Obviously, temporal tagging of most of the languages has never been addressed before so that HeidelTime can be used either as baseline temporal tagger for all these languages or the automatically created resources can be used as starting point for (manually) developing language resources. Of course, the quality of the automatically created resources differs significantly between languages, but we hope that they are useful for at least some of you. Note that we plan to improve the automatically created resources, so if you plan to improve the resources of a particular language, please let us know.
+If you want to know more about "HeidelTime as a Baseline Temporal Tagger for All Languages", please see our EMNLP'15 short paper: https://aclweb.org/anthology/D/D15/D15-1063.pdf
+On Saturday, September 19, we will present our poster in "Session 2E: Information Extraction" at 13:30 to 15:10. If you are at EMNLP in Lisbon, you can find us there. The poster looks like this:
+http://dbs.ifi.uni-heidelberg.de/fileadmin/Team/jannik/jannikstroetgen_emnlp2015_poster.pdf 
+We appreciate your interest and feedback.
+
+Best Regards,
+The HeidelTime Team
+https://github.com/HeidelTime/heideltime/
+Twitter: @HeidelTime (https://twitter.com/heideltime)
+
+
 
 # June 16, 2015
 
