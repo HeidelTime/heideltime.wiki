@@ -13,6 +13,8 @@
 
 This section explains how to use Maven with HeidelTime.
 
+A basic set of dependencies to use HeidelTime in your project are the following two:
+
 ```xml
 		<dependency>
 			<groupId>org.apache.uima</groupId>
