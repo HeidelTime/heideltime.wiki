@@ -1,3 +1,10 @@
+# Table of contents
+* [Automatically Created Resources for 200+ Languages](#automatically-created-resources-for-200-languages)
+
+<!--- END OF TOC -->
+
+
+
 # Automatically Created Resources for 200+ Languages
 Starting with version 2.0, HeidelTime contains automatically created resources for 200+ languages. These language resources are contained in HeidelTime's "resources" folder and are named with "auto-x". 
 

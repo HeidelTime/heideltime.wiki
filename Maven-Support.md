@@ -1,6 +1,9 @@
 # Table of contents
 * [Introduction](#introduction)
 * [Dependencies](#dependencies)
+  * [Stanford POS Tagger](#stanford-pos-tagger)
+  * [JVnTextPro](#jvntextpro)
+* [List of versions](#list-of-versions)
 
 <!--- END OF TOC -->
 
@@ -10,13 +13,55 @@
 
 This section explains how to use Maven with HeidelTime.
 
-Maven, as a method of managing and getting packages, is in theory an ideal tool to build HeidelTime in a uniform manner. However, since there are dependencies that none of the public Maven repositories can satisfy, we unfortunately cannot offer a fully integrated Maven solution, or can supply a package downloadable from a central repository. Hence, to use Maven with HeidelTime, we need a few extra steps before we can build.
+```xml
+		<dependency>
+			<groupId>org.apache.uima</groupId>
+			<artifactId>uimaj-core</artifactId>
+			<version>2.8.1</version>
+		</dependency>
+		<dependency>
+			<groupId>org.github.heideltime</groupId>
+			<artifactId>heideltime</artifactId>
+			<version>2.0.1</version>
+		</dependency>
+```
+
 
 ## Dependencies
 
-HeidelTime's source code includes references to the JVnTextPro tool for Vietnamese tokenization. This piece of software does not feature any Maven support, so for an error-free compilation of HeidelTime with Maven, we first need to build JVnTextPro with Maven. We do this by:
-  1. Grabbing and extracting a copy of [JVnTextPro](http://jvntextpro.sourceforge.net/)
-  1. Moving `$HEIDELTIME_HOME/metadata/jvntextpro-pom.xml` to JVnTextPro's root folder and renaming it into `pom.xml`
-  1. Building JVnTextPro: `mvn install`
-  1. Installing the resulting .jar file into HeidelTime's local repository: `mvn org.apache.maven.plugins:maven-install-plugin:2.3.1:install-file -Dfile=target/jvntextpro-2.0.jar -DgroupId=jvntextpro -DartifactId=jvntextpro -Dversion=2.0 -Dpackaging=jar -DlocalRepositoryPath=$HEIDELTIME_HOME/repo/`
-  1. Compiling HeidelTime from within the kit folder: `mvn install`
+Beyond basic functionality, some of HeidelTime's functionality necessitates additional dependencies.
+
+### Stanford POS Tagger
+
+In order to process documents in Arabic (or other languages that the Stanford POS Tagger supports), you will need to add Stanford's CoreNLP package as a dependency:
+
+```xml
+		<dependency>
+			<groupId>edu.stanford.nlp</groupId>
+			<artifactId>stanford-corenlp</artifactId>
+			<version>3.3.1</version>
+		</dependency>
+```
+
+### JVnTextPro
+
+In order to use JVnTextPro as a preprocessor for Vietnamese documents, you may need to include the following packages into your Maven manifest:
+
+```xml
+		<dependency>
+			<groupId>args4j</groupId>
+			<artifactId>args4j</artifactId>
+			<version>2.32</version>
+		</dependency>
+		<dependency>
+			<groupId>com.dbtsai.lbfgs</groupId>
+			<artifactId>lbfgs</artifactId>
+			<version>0.1</version>
+		</dependency>
+```
+
+
+## List of versions
+
+An overview of released HeidelTime versions can be found here:
+http://mvnrepository.com/artifact/com.github.heideltime/heideltime
