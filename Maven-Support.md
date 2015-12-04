@@ -22,7 +22,7 @@ A basic set of dependencies to use HeidelTime in your project are the following 
 			<version>2.8.1</version>
 		</dependency>
 		<dependency>
-			<groupId>org.github.heideltime</groupId>
+			<groupId>com.github.heideltime</groupId>
 			<artifactId>heideltime</artifactId>
 			<version>2.0.1</version>
 		</dependency>
