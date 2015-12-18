@@ -1,5 +1,6 @@
 # Table of contents
 * [Changelog](#changelog)
+  * [Version 2.1](#version-21)
   * [Version 2.0](#version-20)
   * [Version 1.9](#version-19)
   * [Version 1.8](#version-18)
@@ -17,6 +18,14 @@
 
 <!--- END OF TOC -->
 # Changelog
+
+### Version 2.1
+SHA: 378e476
+
+  * fixed: TreeTaggerWrapper no longer creates temporary files which speeds up processing `[`Core`]`
+  * fixed: Various improvements to Maven support `[`Maven`]`
+  * fixed: Errors in Arabic resources `[`Resources`]`
+  * fixed: Values in IntervalTagger that were switched for a while `[`Core`]`
 
 ### Version 2.0
 SHA: b9248e0
