@@ -1,4 +1,5 @@
 # Table of contents
+* [December 22, 2015](#december-22-2015)
 * [September 19, 2015](#september-19-2015)
 * [June 16, 2015](#june-16-2015)
 * [December 8, 2014](#december-8-2014)
@@ -9,6 +10,36 @@
 * [April 18, 2013](#april-18-2013)
 
 <!--- END OF TOC -->
+
+# December 22, 2015
+
+Dear HeidelTime users,
+
+We are happy to announce the release of version 2.1 of our multilingual, domain-sensitive temporal tagger HeidelTime - the HeidelTime 2015 Christmas version. As the previous version, it contains manually created resources for 13 languages and automatically created resources for more than 200 languages.
+
+
+HeidelTime is on GitHub: 
+https://github.com/HeidelTime/heideltime/
+
+Downloads can be found here:
+https://github.com/HeidelTime/heideltime/releases
+
+Demo can be found here:
+http://heideltime.ifi.uni-heidelberg.de/heideltime/
+
+
+Due to several request - as a Christmas present - we worked a bit on runtime performance. Thus, this version of HeidelTime is for the most part a maintenance release. A major change we implemented is a reworking of our TreeTaggerWrapper that speeds up preprocessing enormously, particularly when processing a many documents either in a UIMA pipeline or programmatically with the standalone version. Special thanks to Henning Wachsmuth (Bauhaus-Universität Weimar) for the contributions!
+
+Other changes are made up mostly of fixes to Arabic resources, the Interval Tagger, and a major rework of Maven integration.
+
+
+We appreciate your interest and feedback.
+
+Best Regards,
+The HeidelTime Team
+https://github.com/HeidelTime/heideltime/
+Twitter: @HeidelTime (https://twitter.com/heideltime)
+
 
 # September 19, 2015
 
