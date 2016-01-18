@@ -44,10 +44,9 @@ At this point, we will import the source code into an Eclipse project. To do tha
   1. Give the project a name (i.e., `heideltime`), untick **Use default location** and enter or browse to the location of the `heideltime` folder we created during the cloning process. Hit **Next**.
     * In the **Source** tab, make sure that the `src/` folder is marked as a source folder and that the **Default output folder** is named "`class`", not "`bin`".
     * In the **Libraries** tab, make sure that `uima-core.jar` from the `lib/` folder is added as a library.
+  1. Right click on the project, go to **Configure** and then select **Convert to Maven Project**.
 
 At this point, you should have a project filled with source code and are almost ready to get going.
-
-Note that as of **HeidelTime** 1.3, you will need copies of the [StanfordPOSTaggerWrapper](StanfordPOSTaggerWrapper.md) `.jar` file and the [JVnTextProWrapper](JVnTextProWrapper.md) `bin` to be linked as **Libraries** inside your Eclipse project for all error messages to disappear. Eclipse will still be able to compile everything but those two wrappers without them, though.
 
 
 # Finishing touches
