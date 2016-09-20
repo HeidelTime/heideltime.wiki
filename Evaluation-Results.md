@@ -49,11 +49,11 @@
 
 ## Introduction
 
-This page contains the evaluation results of version 2.0 of **HeidelTime**.
+This page contains the evaluation results of version 2.2 of **HeidelTime**.
 
-**Operating system**: Ubuntu Linux
+**Operating system**: Debian Linux
 
-**Java version**: 1.7.0_79
+**Java version**: 1.8.0_101
 
 **Locale**: en\_GB (unless given in the workflow description in ReproduceEvaluationResults)
 
@@ -199,9 +199,9 @@ This page contains the evaluation results of version 2.0 of **HeidelTime**.
 |:-----|:--------------|:-----------|:------------|
 | Extraction (lenient) | 92.7% | 81.5% | 86.8% |
 | Extraction (strict) | 64.1% | 56.4% | 60.0% |
-| Normalization (value) | 75.4% | 78.1% | 76.7% |
-| Extraction & Normalization (lenient + VAL) | 69.9% | 61.5% | 65.4% |
-| Extraction & Normalization (strict + VAL) | 51.2% | 45.0% | 47.9% |
+| Normalization (value) | 75.6% | 78.3% | 76.9% |
+| Extraction & Normalization (lenient + VAL) | 70.1% | 61.7% | 65.6% |
+| Extraction & Normalization (strict + VAL) | 51.4% | 45.2% | 48.1% |
 
 ### TempEval2 Evaluation Corpus
 
@@ -232,7 +232,7 @@ The Spanish TempEval2 Evaluation Corpus is essentially the same as TempEval 3 ve
 | Extraction (strict) | 73.3% | 88.72% | 80.28% |
 | Extraction (relaxed) | 77.41% | 93.69% | 84.78% |
 
-  * **Attribute value F1**: 76.64%
+  * **Attribute value F1**: 76.47%
   * **Attribute type F1**: 82.18%
 
 ### TempEval 2 Italian Test Corpus evaluated with TE3-Tools

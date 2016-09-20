@@ -1,5 +1,6 @@
 # Table of contents
 * [Changelog](#changelog)
+  * [Version 2.2](#version-22)
   * [Version 2.1](#version-21)
   * [Version 2.0](#version-20)
   * [Version 1.9](#version-19)
@@ -18,6 +19,13 @@
 
 <!--- END OF TOC -->
 # Changelog
+
+### Version 2.2
+  
+  * added: temponym tagging functionality `[`Core`]`
+  * added: English temponym resources `[`Resources`]`
+  * fixed: parameter pos set to "no" (POSTagger.NO) works for all languages now (AllLanguagesTokenizer) `[`Standalone`]`
+  * fixed: several minor issues
 
 ### Version 2.1
 SHA: 378e476
