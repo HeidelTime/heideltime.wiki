@@ -48,6 +48,8 @@ At this point, we will import the source code into an Eclipse project. To do tha
 
 At this point, you should have a project filled with source code and are almost ready to get going.
 
+Note that as of **HeidelTime** 1.3, you will need copies of the [StanfordPOSTaggerWrapper](StanfordPOSTaggerWrapper.md) `.jar` file and the [JVnTextProWrapper](JVnTextProWrapper.md) `bin` to be linked as **Libraries** inside your Eclipse project for all error messages to disappear. Eclipse will still be able to compile everything but those two wrappers without them, though.
+
 
 # Finishing touches
 
