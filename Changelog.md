@@ -21,7 +21,7 @@
 # Changelog
 
 ### Version 2.2.1
-SHA: 378e476 
+SHA: f7e4c3f
 
   * added: temponym tagging functionality `[`Core`]`
   * added: English temponym resources `[`Resources`]`
