@@ -21,7 +21,8 @@
 # Changelog
 
 ### Version 2.2
-  
+SHA: efb87ba 
+
   * added: temponym tagging functionality `[`Core`]`
   * added: English temponym resources `[`Resources`]`
   * fixed: parameter pos set to "no" (POSTagger.NO) works for all languages now (AllLanguagesTokenizer) `[`Standalone`]`
