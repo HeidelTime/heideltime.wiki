@@ -1,4 +1,5 @@
 # Table of contents
+* [October 7, 2016](#october-7-2016)
 * [December 22, 2015](#december-22-2015)
 * [September 19, 2015](#september-19-2015)
 * [June 16, 2015](#june-16-2015)
@@ -10,6 +11,35 @@
 * [April 18, 2013](#april-18-2013)
 
 <!--- END OF TOC -->
+
+# October 7, 2016
+
+Dear HeidelTime users,
+
+We are happy to announce the release of version 2.2.1 of our multilingual, domain-sensitive temporal tagger HeidelTime. As the previous version, it contains manually created resources for 13 languages and automatically created resources for more than 200 languages.
+
+In addition to several smaller changes, HeidelTime can now also be used for English temponym tagging. That is, expressions such as "John F. Kennedy's death" and "Cuban Revolutionary War" can be detected and normalized to a particular date ("1963-11-22" for "John F. Kennedy's death") or a particular time interval in four-tuple representation with lower and upper bounds for the begin and end of the interval ("[1953-07-26, 1953-07-26, 1959-01-01, 1959-01-01]" for "Cuban Revolutionary War"). For more details on temponym tagging in general and with HeidelTime, see our WWW'16 [1] and TempWeb'16 [2] papers
+
+HeidelTime is on GitHub:
+https://github.com/HeidelTime/heideltime/
+
+Downloads can be found here:
+https://github.com/HeidelTime/heideltime/releases
+
+Demo can be found here:
+http://heideltime.ifi.uni-heidelberg.de/heideltime/
+
+If you use HeidelTime's standalone version, be aware that the config.props file changed due to the integration of temponyms. The new HeidelTime version in combination with the old config.props file will cause errors. By default, temponym tagging is turned off. If you use it, be aware that HeidelTime's initialization phase takes longer and that "date-style temponyms" are tagged as TIMEX3 expressions although they are not defined in the temporal markup language TimeML. 
+
+We appreciate your interest and feedback.
+
+Best Regards,
+The HeidelTime Team
+https://github.com/HeidelTime/heideltime/
+Twitter: @HeidelTime (https://twitter.com/heideltime)
+
+[1] http://www2016.net/proceedings/proceedings/p915.pdf
+[2] http://www2016.net/proceedings/companion/p841.pdf
 
 # December 22, 2015
 
