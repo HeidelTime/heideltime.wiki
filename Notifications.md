@@ -31,6 +31,8 @@ http://heideltime.ifi.uni-heidelberg.de/heideltime/
 
 If you use HeidelTime's standalone version, be aware that the config.props file changed due to the integration of temponyms. The new HeidelTime version in combination with the old config.props file will cause errors. By default, temponym tagging is turned off. If you use it, be aware that HeidelTime's initialization phase takes longer and that "date-style temponyms" are tagged as TIMEX3 expressions although they are not defined in the temporal markup language TimeML. 
 
+Also, we started a Wiki page containing FAQs and the readme of the UIMA heideltime-kit and the Manual of the standalone version are updated and extended. For example, the standalone Manual now contains example code how to run HeidelTime from within Java projects. 
+
 We appreciate your interest and feedback.
 
 Best Regards,
