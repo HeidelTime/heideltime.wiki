@@ -20,8 +20,8 @@
 <!--- END OF TOC -->
 # Changelog
 
-### Version 2.2
-SHA: efb87ba 
+### Version 2.2.1
+SHA: 378e476 
 
   * added: temponym tagging functionality `[`Core`]`
   * added: English temponym resources `[`Resources`]`
