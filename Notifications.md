@@ -16,9 +16,27 @@
 
 Dear HeidelTime users,
 
-We are happy to announce the release of version 2.2.1 of our multilingual, domain-sensitive temporal tagger HeidelTime. As the previous version, it contains manually created resources for 13 languages and automatically created resources for more than 200 languages.
+We are happy to announce the release of version 2.2.1 of our
+multilingual, domain-sensitive temporal tagger HeidelTime.
 
-In addition to several smaller changes, HeidelTime can now also be used for English temponym tagging. That is, expressions such as "John F. Kennedy's death" and "Cuban Revolutionary War" can be detected and normalized to a particular date ("1963-11-22" for "John F. Kennedy's death") or a particular time interval in four-tuple representation with lower and upper bounds for the begin and end of the interval ("[1953-07-26, 1953-07-26, 1959-01-01, 1959-01-01]" for "Cuban Revolutionary War"). For more details on temponym tagging in general and with HeidelTime, see our WWW'16 [1] and TempWeb'16 [2] papers
+As the previous version, it contains manually created resources for 13
+languages and automatically created resources for more than 200 languages.
+
+Due to some questions that we keep on receiving, we started a Wiki page
+containing FAQs and updated and extended the readme of the UIMA
+heideltime-kit and the Manual of the standalone version. For example,
+the standalone Manual now contains example code how to run HeidelTime
+from within Java projects.
+
+In addition to several smaller changes, HeidelTime can now also be used
+for English temponym tagging. That is, expressions such as "John F.
+Kennedy's death" and "Cuban Revolutionary War" can be detected and
+normalized to a particular date ("1963-11-22" for "John F. Kennedy's
+death") or a particular time interval in four-tuple representation with
+lower and upper bounds for the begin and end of the interval
+("[1953-07-26, 1953-07-26, 1959-01-01, 1959-01-01]" for "Cuban
+Revolutionary War"). For more details on temponym tagging in general and
+with HeidelTime, see our WWW'16 [1] and TempWeb'16 [2] papers, respectively.
 
 HeidelTime is on GitHub:
 https://github.com/HeidelTime/heideltime/
@@ -26,12 +44,18 @@ https://github.com/HeidelTime/heideltime/
 Downloads can be found here:
 https://github.com/HeidelTime/heideltime/releases
 
-Demo can be found here:
+Demo can be found here (will be updated to 2.2.1 soon):
 http://heideltime.ifi.uni-heidelberg.de/heideltime/
 
-If you use HeidelTime's standalone version, be aware that the config.props file changed due to the integration of temponyms. The new HeidelTime version in combination with the old config.props file will cause errors. By default, temponym tagging is turned off. If you use it, be aware that HeidelTime's initialization phase takes longer and that "date-style temponyms" are tagged as TIMEX3 expressions although they are not defined in the temporal markup language TimeML. 
+If you use HeidelTime's standalone version, be aware that the
+config.props file changed due to the integration of temponyms. The new
+HeidelTime version in combination with the old config.props file will
+cause errors.
 
-Also, we started a Wiki page containing FAQs and the readme of the UIMA heideltime-kit and the Manual of the standalone version are updated and extended. For example, the standalone Manual now contains example code how to run HeidelTime from within Java projects. 
+By default, temponym tagging is turned off. If you use it, be aware that
+HeidelTime's initialization phase takes longer and that "date-style
+temponyms" are tagged as TIMEX3 expressions although they are not
+defined in the temporal markup language TimeML.
 
 We appreciate your interest and feedback.
 
